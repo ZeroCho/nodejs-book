@@ -14,5 +14,8 @@
     "express-session": "^1.17.2",
     "morgan": "^1.10.0",
     "multer": "^2.5.0"
+  },
+  "overrides": {
+    "semver@>=7 <7.5.2": "^7.7.0"
   }
 }
