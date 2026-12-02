@@ -1,0 +1,24 @@
+diff --git a/node_modules/artillery/dist/lib/cmds/run.js b/node_modules/artillery/dist/lib/cmds/run.js
+--- a/node_modules/artillery/dist/lib/cmds/run.js
++++ b/node_modules/artillery/dist/lib/cmds/run.js
+@@ -9,7 +9,7 @@
+ import { createRequire } from 'node:module';
+ import { promisify as p } from 'node:util';
+ import { Args, Command, Flags } from '@oclif/core';
+-import _csv from 'csv-parse';
++import { parse as _csv } from 'csv-parse';
+ import createDebug from 'debug';
+ import { CommonRunFlags } from "../cli/common-flags.js";
+ const debug = createDebug('commands:run');
+diff --git a/node_modules/artillery/dist/lib/util/prepare-test-execution-plan.js b/node_modules/artillery/dist/lib/util/prepare-test-execution-plan.js
+--- a/node_modules/artillery/dist/lib/util/prepare-test-execution-plan.js
++++ b/node_modules/artillery/dist/lib/util/prepare-test-execution-plan.js
+@@ -2,7 +2,7 @@
+ import { createRequire } from 'node:module';
+ import path from 'node:path';
+ import { promisify as p } from 'node:util';
+-import csv from 'csv-parse';
++import { parse as csv } from 'csv-parse';
+ import createDebug from 'debug';
+ const debug = createDebug('artillery');
+ // Used for: loading user-provided .js scripts and esbuild-generated

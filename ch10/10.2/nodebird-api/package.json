@@ -10,21 +10,29 @@
   "author": "Zero Cho",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.0.0",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.5",
     "dotenv": "^16.0.1",
     "express": "^4.17.1",
     "express-session": "^1.17.1",
     "morgan": "^1.10.0",
-    "mysql2": "^2.1.0",
+    "mysql2": "^3.26.0",
     "nunjucks": "^3.2.1",
     "passport": "^0.6.0",
     "passport-kakao": "1.0.0",
     "passport-local": "^1.0.0",
-    "sequelize": "^6.19.2",
-    "uuid": "^8.3.2"
+    "sequelize": "^6.37.8",
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
-    "nodemon": "^2.0.16"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "passport-kakao": {
+      "passport-oauth2": "^1.8.0"
+    },
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

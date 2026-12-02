@@ -1,10 +1,8 @@
 const { Post, Hashtag } = require('../models');
 
 exports.afterUploadImage = (req, res) => {
-  console.log(req.file);
-  const filePath = req.file.path.split('/').splice(0, 3).join('/');
-  const originalUrl = `${filePath}/${req.file.filename}`;
-  const url = originalUrl.replace(/\/original\//, '/thumb/');
+  const originalUrl = req.file.path;
+  const url = req.file.thumbnailUrl;
   res.json({ url, originalUrl });
 };
 
