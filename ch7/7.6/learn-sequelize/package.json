@@ -11,7 +11,7 @@
   "dependencies": {
     "express": "^4.17.3",
     "morgan": "^1.10.0",
-    "mysql2": "^2.3.3",
+    "mysql2": "^3.26.0",
     "nunjucks": "^3.2.3",
     "sequelize": "^6.19.0",
     "sequelize-cli": "^6.4.1"
