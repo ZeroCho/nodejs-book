@@ -12,7 +12,7 @@ describe('isLoggedIn', () => {
       isAuthenticated: jest.fn(() => true),
     };
     isLoggedIn(req, res, next);
-    expect(next).toBeCalledTimes(1);
+    expect(next).toHaveBeenCalledTimes(1);
   });
 
   test('로그인 되어있지 않으면 isLoggedIn이 에러를 응답해야 함', () => {
@@ -20,8 +20,8 @@ describe('isLoggedIn', () => {
       isAuthenticated: jest.fn(() => false),
     };
     isLoggedIn(req, res, next);
-    expect(res.status).toBeCalledWith(403);
-    expect(res.send).toBeCalledWith('로그인 필요');
+    expect(res.status).toHaveBeenCalledWith(403);
+    expect(res.send).toHaveBeenCalledWith('로그인 필요');
   });
 });
 
@@ -37,7 +37,7 @@ describe('isNotLoggedIn', () => {
     };
     isNotLoggedIn(req, res, next);
     const message = encodeURIComponent('로그인한 상태입니다.');
-    expect(res.redirect).toBeCalledWith(`/?error=${message}`);
+    expect(res.redirect).toHaveBeenCalledWith(`/?error=${message}`);
   });
 
   test('로그인 되어있지 않으면 isNotLoggedIn이 next를 호출해야 함', () => {

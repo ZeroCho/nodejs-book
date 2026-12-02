@@ -1,4 +1,4 @@
-jest.mock('../models/user');
+jest.mock('../models/user', () => ({ findOne: jest.fn() }));
 const { addFollowing } = require('../controllers/user');
 
 describe('addFollowing', () => {
@@ -14,13 +14,13 @@ describe('addFollowing', () => {
       params: { id: 2 },
     };
     await addFollowing(req, res, next);
-    expect(res.send).toBeCalledWith('success');
+    expect(res.send).toHaveBeenCalledWith('success');
   });
 
   test('사용자를 못 찾으면 next(error)를 호출함', async () => {
     const error = '사용자 못 찾음';
     User.findOne.mockReturnValue(Promise.reject(error));
     await addFollowing(req, res, next);
-    expect(next).toBeCalledWith(error);
+    expect(next).toHaveBeenCalledWith(error);
   });
 });

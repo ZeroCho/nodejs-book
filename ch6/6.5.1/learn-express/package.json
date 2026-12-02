@@ -15,5 +15,8 @@
   },
   "devDependencies": {
     "nodemon": "^2.0.15"
+  },
+  "overrides": {
+    "semver@>=7 <7.5.2": "^7.7.0"
   }
 }

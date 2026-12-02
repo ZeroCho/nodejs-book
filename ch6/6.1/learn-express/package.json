@@ -9,5 +9,8 @@
   },
   "dependencies": {
     "express": "^4.17.3"
+  },
+  "overrides": {
+    "semver@>=7 <7.5.2": "^7.7.0"
   }
 }
