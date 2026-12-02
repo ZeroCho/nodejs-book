@@ -11,8 +11,7 @@
   "author": "ZeroCho",
   "license": "MIT",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.169.0",
-    "aws-sdk": "^2.699.0",
+    "@aws-sdk/client-s3": "^3.1183.0",
     "bcrypt": "^6.0.0",
     "connect-redis": "^4.0.4",
     "cookie-parser": "^1.4.5",
@@ -30,15 +29,23 @@
     "passport": "^0.4.1",
     "passport-kakao": "1.0.0",
     "passport-local": "^1.0.0",
-    "pm2": "^4.4.0",
+    "pm2": "^7.1.2",
     "redis": "^3.0.2",
-    "sequelize": "^6.29.0",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^5.5.1",
     "winston": "^3.2.1"
   },
   "devDependencies": {
-    "jest": "^24.9.0",
-    "nodemon": "^2.0.4",
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14",
     "supertest": "^4.0.2"
+  },
+  "overrides": {
+    "passport-kakao": {
+      "passport-oauth2": "^1.8.0"
+    },
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

@@ -9,7 +9,7 @@
   "author": "Zero Cho",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.0.1",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.4",
     "dotenv": "^16.0.0",
     "express": "^4.17.1",
@@ -20,12 +20,17 @@
     "nunjucks": "^3.2.0",
     "passport": "^0.6.0",
     "passport-local": "^1.0.0",
-    "sequelize": "^6.19.2",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^6.4.1",
     "socket.io": "^4.5.1",
     "sse": "^0.0.8"
   },
   "devDependencies": {
-    "nodemon": "^2.0.16"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }

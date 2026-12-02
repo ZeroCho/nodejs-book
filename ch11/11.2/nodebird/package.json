@@ -10,7 +10,7 @@
   "author": "ZeroCho",
   "license": "MIT",
   "dependencies": {
-    "bcrypt": "^5.0.1",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.3",
     "dotenv": "^16.0.0",
     "express": "^4.16.3",
@@ -22,11 +22,19 @@
     "passport": "^0.6.0",
     "passport-kakao": "^1.0.0",
     "passport-local": "^1.0.0",
-    "sequelize": "^6.0.0",
+    "sequelize": "^6.37.8",
     "sequelize-cli": "^6.0.0"
   },
   "devDependencies": {
-    "jest": "^28.1.0",
-    "nodemon": "^2.0.16"
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "passport-kakao": {
+      "passport-oauth2": "^1.8.0"
+    },
+    "sequelize": {
+      "uuid": "^11.1.1"
+    }
   }
 }
