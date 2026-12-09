@@ -9,7 +9,6 @@ const connect = () => {
   }
   mongoose.connect(MONGO_URL, {
     dbName: 'gifchat',
-    useNewUrlParser: true,
   }).then(() => {
     console.log("몽고디비 연결 성공");
   }).catch((err) => {

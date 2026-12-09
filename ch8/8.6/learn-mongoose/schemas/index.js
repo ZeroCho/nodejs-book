@@ -1,12 +1,12 @@
 const mongoose = require('mongoose');
+const mongoUri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/admin';
 
 const connect = () => {
   if (process.env.NODE_ENV !== 'production') {
     mongoose.set('debug', true);
   }
-  mongoose.connect('mongodb://root:nodejsbook@localhost:27017/admin', {
+  mongoose.connect(mongoUri, {
     dbName: 'nodejs',
-    useNewUrlParser: true,
   }).then(() => {
     console.log("몽고디비 연결 성공");
   }).catch((err) => {
